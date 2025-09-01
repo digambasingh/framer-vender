@@ -34,7 +34,7 @@ mongoose
 
 // Routes
 app.get("/", (req, res) => {
-  res.json({ message: "Welcome to Farmer Backend!" });
+  res.render("home", { error: null });
 });
 
 app.post("/signup", async (req, res) => {
