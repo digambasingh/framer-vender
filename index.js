@@ -28,17 +28,17 @@ const cors = require("cors");
 app.use(cors());
 
 // database connection---------------
-const url = 'mongodb://127.0.0.1:27017/';
-const database = 'farmer';
-mongoose.connect(url,{
-    dbName:database
-})
-.then(()=>{
-    console.log("successfully connected!");
-})
-.catch(()=>{
-    console.log("database not connected!");
-});
+// const url = 'mongodb://127.0.0.1:27017/';
+// const database = 'farmer';
+// mongoose.connect(url,{
+//     dbName:database
+// })
+// .then(()=>{
+//     console.log("successfully connected!");
+// })
+// .catch(()=>{
+//     console.log("database not connected!");
+// });
 
 app.use((req, res, next) => {
     res.locals.user = req.session.user || null;
