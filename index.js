@@ -6,6 +6,7 @@ const cors = require("cors");
 const User = require("./models/user.model");
 require("dotenv").config();
 
+
 const app = express();
 
 // --- View Engine Setup ---
